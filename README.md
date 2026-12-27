@@ -2,15 +2,6 @@
 
 A terminal game in plain `sh`. You drag a wrecking ball on a chain and whip it into whatever is chasing you.
 
-```
-WRECKER  score 40  best 40  lives 3
-|                                       x       \*/            |
-|                                                              |
-|                                             (#)              |
-|                                           ..                 |
-|       x                                @..                   |
-+--------------------------------------------------------------+
-```
 
 ## Run
 
